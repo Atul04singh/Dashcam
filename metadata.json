@@ -1,0 +1,13 @@
+{
+  "name": "Nexus Cam: Professional Dashcam",
+  "description": "A high-performance dashcam with GPS tagging, speed logging, and automatic video saving.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "camera",
+    "geolocation"
+  ]
+}
